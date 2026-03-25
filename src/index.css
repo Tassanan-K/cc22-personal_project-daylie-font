@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default
+}
+
+@theme {
+  /* กำหนดชื่อตัวแปรที่ต้องการนำไปใช้เป็น Utility Class */
+  --background-image-login-bg: url('/src/assets/login_bg.jpeg');
+  --background-image-register-bg: url('/src/assets/register_bg.jpeg');
+  --background-image-home-bg: url('/src/assets/home_bg2.jpeg');
+  --background-image-header-bg1: url('/src/assets/header_bg1.jpeg');
+  --background-image-header-bg2: url('/src/assets/header_bg2.jpeg');
+  --background-image-header-bg3: url('/src/assets/header_bg3.jpeg');
+  --background-image-header-bg4: url('/src/assets/pic18.jpeg');
+}
